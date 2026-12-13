@@ -1,0 +1,17 @@
+[project]
+name = "poker-coach"
+version = "0.1.0"
+description = "Terminal no-limit Hold'em coach based on Vosti's 6-max guide and Sklansky & Miller"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+poker-coach = "poker_coach.cli:main"
+poker-coach-gui = "poker_coach.gui:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["poker_coach"]
